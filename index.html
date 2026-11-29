@@ -1,358 +1,46 @@
-
 <!DOCTYPE html>
 <html lang="fr">
-<head><meta property="og:title"
-content="Cabinet Chokri Ammar - Conseiller Fiscal">
-
-<meta property="og:description"
-content="Votre partenaire pour une meilleure gestion fiscale.">
-
-<meta property="og:image"
-content="https://TON-USERNAME.github.io/TON-REPOSITORY/carte-visite.jpg">
-
-<meta property="og:type" content="website">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Cabinet Chokri Ammar | Conseiller Fiscal</title>
-
 <meta name="description" content="Cabinet Chokri Ammar, conseiller fiscal à Grombalia. Conseil fiscal, audit, RNE et accompagnement des entreprises.">
-<meta name="theme-color" content="#14532d">
 
-<!-- FACEBOOK ET WHATSAPP -->
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="Cabinet Chokri Ammar">
-<meta property="og:title" content="Cabinet Chokri Ammar | Conseiller Fiscal">
-<meta property="og:description" content="Votre partenaire fiscal à Grombalia : conseil fiscal, accompagnement et assistance aux entreprises.">
-<meta property="og:url" content="SITE_URL">
-<meta property="og:image" content="SITE_URL/cabinet-chokri-ammar-partage.jpg">
-<meta property="og:image:secure_url" content="SITE_URL/cabinet-chokri-ammar-partage.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cabinet Chokri Ammar - Conseiller Fiscal">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cabinet Chokri Ammar | Conseiller Fiscal">
-<meta name="twitter:description" content="Votre partenaire fiscal à Grombalia.">
-<meta name="twitter:image" content="SITE_URL/cabinet-chokri-ammar-partage.jpg">
-.cabinet-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 25px;
-  padding: 35px 7%;
-  background: #f1f8f3;
-}
-
-.cabinet-gallery img {
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-  border-radius: 12px;
-}
-
-.cabinet-logo {
-  width: 220px;
-}
-
-.cabinet-card {
-  width: 500px;
-}
-
-.cabinet-photo {
-  width: 280px;
-}
 <style>
-* {
-box-sizing:border-box;
-margin:0;
-padding:0;
-scroll-behavior:smooth;
-}
-
-body {
-font-family:Arial,sans-serif;
-color:#263b30;
-background:white;
-line-height:1.6;
-}
-
-header {<div class="cabinet-gallery">
-  <img src="logo-cabinet.png"
-       alt="Logo Cabinet Chokri Ammar"
-       class="cabinet-logo">
-
-  <img src="carte-visite.jpg"
-       alt="Carte de visite Cabinet Chokri Ammar"
-       class="cabinet-card">
-
-  <img src="photo-cabinet.jpg"
-       alt="Photo professionnelle"
-       class="cabinet-photo">
-</div>
-background:#103f27;
-color:white;
-padding:12px 7%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:18px;
-flex-wrap:wrap;
-}
-
-.brand {
-display:flex;
-align-items:center;
-gap:13px;
-min-width:230px;
-}
-
-.brand img {
-width:66px;
-height:66px;
-object-fit:contain;
-background:white;
-border-radius:9px;
-padding:3px;
-}
-
-.logo {
-font-size:18px;
-font-weight:bold;
-letter-spacing:.4px;
-}
-
-.brand small {
-display:block;
-color:#e8d49a;
-font-size:12px;
-letter-spacing:1.4px;
-}
-
-nav {
-display:flex;
-align-items:center;
-justify-content:center;
-flex-wrap:wrap;
-}
-
-nav a {
-color:white;
-text-decoration:none;
-margin:7px 9px;
-font-size:14px;
-}
-
-nav a:hover {
-color:#f0d48a;
-}
-
-.hero {
-background:linear-gradient(135deg,#edf6ef,#fffdf7);
-text-align:center;
-padding:48px 20px 68px;
-}
-
-.hero-logo {
-width:min(290px,75vw);
-height:auto;
-object-fit:contain;
-margin:0 auto 12px;
-display:block;
-}
-
-.hero h1 {
-font-size:36px;
-color:#14532d;
-}
-
-.hero h2 {
-color:#a87916;
-margin:7px 0 12px;
-letter-spacing:2px;
-}
-
-.hero p {
-margin:15px auto;
-max-width:650px;
-}
-
-.btn {
-display:inline-block;
-background:#26734d;
-color:white;
-padding:13px 24px;
-border:0;
-border-radius:6px;
-text-decoration:none;
-cursor:pointer;
-font-weight:bold;
-}
-
-.btn:hover {
-background:#14532d;
-}
-
-section {
-padding:58px 7%;
-text-align:center;
-}
-
-h2 {
-color:#14532d;
-margin-bottom:20px;
-}
-
-.about-text {
-max-width:850px;
-margin:auto;
-}
-
-.services {
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-gap:18px;
-}
-
-.service {
-background:#f1f8f3;
-padding:25px;
-border-radius:10px;
-border-bottom:4px solid #26734d;
-}
-
-.service h3 {
-color:#26734d;
-margin-bottom:10px;
-}
-
-.form-section {
-background:#f1f8f3;
-}
-
-.form-container {
-max-width:750px;
-margin:auto;
-background:white;
-padding:28px;
-border-radius:12px;
-text-align:left;
-box-shadow:0 3px 15px #0001;
-}
-
-label {
-display:block;
-font-weight:bold;
-margin:14px 0 5px;
-}
-
-input,select,textarea {
-width:100%;
-padding:12px;
-border:1px solid #ccd8ce;
-border-radius:6px;
-font-size:15px;
-background:white;
-}
-
-textarea {
-min-height:90px;
-resize:vertical;
-}
-
-input[type=checkbox] {
-width:auto;
-}
-
-input[type=file] {
-border:0;
-padding:10px 0;
-}
-
-.form-container button {
-width:100%;
-margin-top:16px;
-font-size:16px;
-}
-
-.note {
-font-size:13px;
-color:#64756a;
-margin-top:10px;
-}
-
-.hidden {
-display:none!important;
-}
-
-.extra {
-border-top:1px solid #ddd;
-margin-top:22px;
-padding-top:18px;
-}
-
-.contact {
-background:#eaf5ed;
-}
-
-.contact p {
-margin:5px 0;
-}
-
-.contact-logo {
-width:155px;
-max-width:55vw;
-display:block;
-margin:0 auto 18px;
-}
-
-footer {
-background:#103f27;
-color:white;
-text-align:center;
-padding:22px;
-}
-
-@media(max-width:600px) {
-header {
-justify-content:center;
-text-align:center;
-gap:12px;
-padding:12px 5%;
-}
-
-.brand {
-justify-content:center;
-}
-
-nav {
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-}
-
-nav a {
-margin:5px 7px;
-}
-
-.hero {
-padding:38px 16px 48px;
-}
-
-.hero h1 {
-font-size:29px;
-}
-
-section {
-padding:43px 5%;
-}
-
-.form-container {
-padding:19px;
-}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#263b30;background:white;line-height:1.6}
+header{background:#14532d;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:20px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:#eaf5ed;text-align:center;padding:85px 20px}
+.hero h1{font-size:38px;color:#14532d}
+.hero h2{color:#26734d;margin:12px}
+.hero p{margin:15px}
+.btn{display:inline-block;background:#26734d;color:white;padding:13px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+section{padding:60px 7%;text-align:center}
+h2{color:#14532d;margin-bottom:20px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.service{background:#f1f8f3;padding:25px;border-radius:10px;border-bottom:4px solid #26734d}
+.service h3{color:#26734d;margin-bottom:10px}
+.form-section{background:#f1f8f3}
+.form-container{max-width:750px;margin:auto;background:white;padding:28px;border-radius:12px;text-align:left;box-shadow:0 3px 15px #0001}
+label{display:block;font-weight:bold;margin:14px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd8ce;border-radius:6px;font-size:15px;background:white}
+textarea{min-height:90px;resize:vertical}
+input[type=checkbox]{width:auto}
+input[type=file]{border:0;padding:10px 0}
+.form-container button{width:100%;margin-top:22px;font-size:16px}
+.note{font-size:13px;color:#64756a;margin-top:10px}
+.hidden{display:none!important}
+.extra{border-top:1px solid #ddd;margin-top:22px;padding-top:18px}
+.contact{background:#eaf5ed}
+footer{background:#14532d;color:white;text-align:center;padding:22px}
+@media(max-width:600px){
+ header{justify-content:center;text-align:center;gap:12px}
+ nav{display:flex;flex-wrap:wrap;justify-content:center}
+ .hero h1{font-size:30px}
+ section{padding:45px 5%}
+ .form-container{padding:19px}
 }
 </style>
 </head>
@@ -360,140 +48,54 @@ padding:19px;
 <body>
 
 <header>
-
-<div class="brand">
-<img src="logo-cabinet.png" alt="Logo Cabinet Chokri Ammar">
-
-<div>
 <div class="logo">CABINET CHOKRI AMMAR</div>
-<small>CONSEILLER FISCAL</small>
-</div>
-</div>
-
 <nav>
 <a href="#accueil">Accueil</a>
-<a href="#apropos">À propos</a>
 <a href="#services">Services</a>
 <a href="#demande">Demande en ligne</a>
 <a href="#contact">Contact</a>
 </nav>
-
 </header>
 
 <div class="hero" id="accueil">
-
-<img class="hero-logo" src="logo-cabinet.png" alt="Cabinet Chokri Ammar">
-
 <h1>Cabinet Chokri Ammar</h1>
-
 <h2>CONSEILLER FISCAL</h2>
-
-<p>
-Votre partenaire pour une meilleure gestion fiscale
-<br>
-et un accompagnement professionnel.
-</p>
-
-<a href="#demande" class="btn">
-Demander une prestation
-</a>
-
+<p>Votre partenaire pour une meilleure gestion fiscale<br>
+et un accompagnement professionnel.</p>
+<a href="#demande" class="btn">Demander une prestation</a>
 </div>
 
 <section id="apropos">
-
 <h2>Bienvenue dans notre cabinet</h2>
-
-<p class="about-text">
-Nous accompagnons les entreprises, les entrepreneurs et les professionnels dans leurs démarches fiscales, administratives et leur développement.
-</p>
-
+<p>Nous accompagnons les entreprises, les entrepreneurs et les professionnels dans leurs démarches fiscales, administratives et leur développement.</p>
 </section>
 
 <section id="services">
-
 <h2>Nos services</h2>
-
 <div class="services">
-
-<div class="service">
-<h3>Service RNE</h3>
-<p>Immatriculation, modification, radiation et dépôt des états financiers.</p>
-</div>
-
-<div class="service">
-<h3>Création de société</h3>
-<p>Accompagnement dans la création de votre entreprise.</p>
-</div>
-
-<div class="service">
-<h3>Personne physique</h3>
-<p>Accompagnement pour le démarrage de votre activité.</p>
-</div>
-
-<div class="service">
-<h3>Service Paie</h3>
-<p>Préparation et suivi des opérations de paie.</p>
-</div>
-
-<div class="service">
-<h3>Déclaration employeur</h3>
-<p>Assistance dans la préparation de votre déclaration employeur.</p>
-</div>
-
-<div class="service">
-<h3>Déclarations fiscales</h3>
-<p>Déclarations mensuelles, annuelles et rectificatives.</p>
-</div>
-
-<div class="service">
-<h3>Régularisation fiscale</h3>
-<p>Accompagnement dans vos démarches de régularisation.</p>
-</div>
-
-<div class="service">
-<h3>Audit fiscal</h3>
-<p>Examen de votre situation fiscale et identification des risques.</p>
-</div>
-
-<div class="service">
-<h3>Consultation fiscale</h3>
-<p>Réponses à vos questions et accompagnement fiscal.</p>
-</div>
-
-<div class="service">
-<h3>Contrôle et contentieux fiscal</h3>
-<p>Assistance et accompagnement en matière de contrôle fiscal et de contentieux.</p>
-</div>
-
-<div class="service">
-<h3>Modification de société</h3>
-<p>Accompagnement dans vos formalités de modification.</p>
-</div>
-
-<div class="service">
-<h3>Autres demandes</h3>
-<p>Contactez-nous pour toute autre prestation.</p>
-</div>
-
+<div class="service"><h3>Service RNE</h3><p>Immatriculation, modification, radiation et dépôt des états financiers.</p></div>
+<div class="service"><h3>Création de société</h3><p>Accompagnement dans la création de votre entreprise.</p></div>
+<div class="service"><h3>Personne physique</h3><p>Accompagnement pour le démarrage de votre activité.</p></div>
+<div class="service"><h3>Service Paie</h3><p>Préparation et suivi des opérations de paie.</p></div>
+<div class="service"><h3>Déclaration employeur</h3><p>Assistance dans la préparation de votre déclaration employeur.</p></div>
+<div class="service"><h3>Déclarations fiscales</h3><p>Déclarations mensuelles, annuelles et rectificatives.</p></div>
+<div class="service"><h3>Régularisation fiscale</h3><p>Accompagnement dans vos démarches de régularisation.</p></div>
+<div class="service"><h3>Audit fiscal</h3><p>Examen de votre situation fiscale et identification des risques.</p></div>
+<div class="service"><h3>Consultation fiscale</h3><p>Réponses à vos questions et accompagnement fiscal.</p></div>
+<div class="service"><h3>Contrôle et contentieux fiscal</h3><p>Assistance et accompagnement en matière de contrôle fiscal et de contentieux.</p></div>
+<div class="service"><h3>Modification de société</h3><p>Accompagnement dans vos formalités de modification.</p></div>
+<div class="service"><h3>Autres demandes</h3><p>Contactez-nous pour toute autre prestation.</p></div>
 </div>
 </section>
 
 <section class="form-section" id="demande">
-
 <h2>Demande de prestation en ligne</h2>
-
-<p style="margin-bottom:25px">
-Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous contactera.
-</p>
+<p style="margin-bottom:25px">Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous contactera.</p>
 
 <div class="form-container">
-
 <form id="clientForm">
 
-<h3 style="color:#14532d">
-1. Informations personnelles
-</h3>
+<h3 style="color:#14532d">1. Informations personnelles</h3>
 
 <label>Nom et prénom *</label>
 <input id="nom" required maxlength="100" placeholder="Votre nom et prénom">
@@ -508,7 +110,6 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <input id="cin" inputmode="numeric" placeholder="Votre numéro CIN">
 
 <label>Votre profil</label>
-
 <select id="profil">
 <option>Particulier</option>
 <option>Entreprise</option>
@@ -517,15 +118,9 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 </select>
 
 <div class="extra">
-
-<h3 style="color:#14532d">
-2. Choix de la prestation
-</h3>
-
+<h3 style="color:#14532d">2. Choix de la prestation</h3>
 <label>Service souhaité *</label>
-
 <select id="service" required>
-
 <option value="">-- Choisir un service --</option>
 <option>Service RNE</option>
 <option>Création de société</option>
@@ -539,14 +134,11 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Contrôle et contentieux fiscal</option>
 <option>Modification de société</option>
 <option>Autre demande</option>
-
 </select>
 </div>
 
 <div id="rne" class="extra hidden">
-
 <h3>Informations RNE</h3>
-
 <label>Type de formalité *</label>
 <select id="typeRne">
 <option>Immatriculation</option>
@@ -556,24 +148,17 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Déclaration des bénéficiaires effectifs</option>
 <option>Autre</option>
 </select>
-
 <label>Dénomination de l'entreprise</label>
 <input id="denomRne">
-
 <label>Matricule fiscal</label>
 <input id="mfRne">
-
 <label>Numéro RNE existant</label>
 <input id="numRne">
-
 </div>
 
 <div id="creation" class="extra hidden">
-
 <h3>Création de société</h3>
-
 <label>Forme juridique</label>
-
 <select id="forme">
 <option>SUARL</option>
 <option>SARL</option>
@@ -581,105 +166,72 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Autre</option>
 <option>À déterminer avec le cabinet</option>
 </select>
-
 <label>Première proposition de dénomination *</label>
 <input id="denom1">
-
 <label>Deuxième proposition</label>
 <input id="denom2">
-
 <label>Troisième proposition</label>
 <input id="denom3">
-
 <label>Activité envisagée</label>
 <input id="activite">
-
 <label>Nombre d'associés</label>
 <input id="associes" type="number" min="1">
-
 <label>Adresse du siège social envisagée</label>
 <input id="siege">
-
 </div>
 
 <div id="personne" class="extra hidden">
-
 <h3>Création personne physique</h3>
-
 <label>Nom et prénom du promoteur</label>
 <input id="nomPromoteur">
-
 <label>Activité envisagée</label>
 <input id="activitePP">
-
 <label>Adresse professionnelle</label>
 <input id="adressePP">
-
 <label>Matricule fiscal (si disponible)</label>
 <input id="mfPP">
-
 <label>Date prévue de début d'activité</label>
 <input id="datePP" type="date">
-
 </div>
 
 <div id="paie" class="extra hidden">
-
 <h3>Service Paie</h3>
-
 <label>Dénomination de l'entreprise</label>
 <input id="denomPaie">
-
 <label>Matricule fiscal</label>
 <input id="mfPaie">
-
 <label>Nombre de salariés</label>
 <input id="nbSalaries" type="number" min="1">
-
 <label>Période concernée</label>
 <input id="periodePaie" placeholder="Exemple : Novembre 2026">
-
 <label>Prestation souhaitée</label>
-
 <select id="typePaie">
 <option>Établissement des fiches de paie</option>
 <option>Gestion mensuelle de la paie</option>
 <option>Calcul des salaires</option>
 <option>Autre</option>
 </select>
-
 </div>
 
 <div id="employeur" class="extra hidden">
-
 <h3>Déclaration employeur</h3>
-
 <label>Dénomination de l'entreprise</label>
 <input id="denomEmployeur">
-
 <label>Matricule fiscal</label>
 <input id="mfEmployeur">
-
 <label>Année concernée</label>
 <input id="anneeEmployeur" placeholder="Exemple : 2026">
-
 <label>Nombre de salariés</label>
 <input id="nbEmployeur" type="number" min="0">
-
 <label>Précisions sur la déclaration</label>
 <textarea id="detailsEmployeur"></textarea>
-
 </div>
 
 <div id="fiscal" class="extra hidden">
-
 <h3>Déclarations et régularisation fiscales</h3>
-
 <label>Matricule fiscal</label>
 <input id="mfFiscal">
-
 <label>Type de déclaration ou demande</label>
-
 <select id="typeFiscal">
 <option>Déclaration mensuelle</option>
 <option>Déclaration annuelle</option>
@@ -687,39 +239,27 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Régularisation fiscale</option>
 <option>Autre</option>
 </select>
-
 <label>Période concernée</label>
 <input id="periode" placeholder="Exemple : 2025">
-
 </div>
 
 <div id="entreprise" class="extra hidden">
-
 <h3>Informations de l'entreprise</h3>
-
 <label>Dénomination sociale</label>
 <input id="denomEntreprise">
-
 <label>Matricule fiscal</label>
 <input id="mfEntreprise">
-
 <label>Numéro RNE</label>
 <input id="rneEntreprise">
-
 </div>
 
 <div id="consultation" class="extra hidden">
-
 <h3>Consultation fiscale</h3>
-
 <label>Entreprise ou activité concernée</label>
 <input id="entrepriseConsultation">
-
 <label>Matricule fiscal (facultatif)</label>
 <input id="mfConsultation">
-
 <label>Thème de consultation</label>
-
 <select id="themeConsultation">
 <option>TVA</option>
 <option>Impôt sur les sociétés</option>
@@ -728,24 +268,17 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Avantages fiscaux</option>
 <option>Autre question fiscale</option>
 </select>
-
 <label>Décrivez votre question</label>
 <textarea id="questionConsultation"></textarea>
-
 </div>
 
 <div id="contentieux" class="extra hidden">
-
 <h3>Contrôle et contentieux fiscal</h3>
-
 <label>Dénomination de l'entreprise</label>
 <input id="denomContentieux">
-
 <label>Matricule fiscal</label>
 <input id="mfContentieux">
-
 <label>Type de contrôle ou contentieux</label>
-
 <select id="typeContentieux">
 <option>Vérification préliminaire</option>
 <option>Vérification approfondie</option>
@@ -753,82 +286,49 @@ Choisissez votre prestation et remplissez le formulaire. Notre cabinet vous cont
 <option>Contentieux fiscal</option>
 <option>Autre situation</option>
 </select>
-
 <label>Période concernée</label>
 <input id="periodeContentieux">
-
 <label>Date de réception de la notification</label>
 <input id="dateContentieux" type="date">
-
 <label>Décrivez votre situation</label>
 <textarea id="detailsContentieux"></textarea>
-
 </div>
 
 <div id="autre" class="extra hidden">
-
 <h3>Autre demande</h3>
-
 <label>Décrivez la prestation souhaitée</label>
 <textarea id="detailsAutre"></textarea>
-
 </div>
 
 <div class="extra">
-
 <h3>3. Informations complémentaires</h3>
-
 <label>Précisions supplémentaires</label>
 <textarea id="details" placeholder="Votre message..."></textarea>
 
 <label>Documents à joindre (facultatif)</label>
-
 <input type="file" id="documents" multiple accept=".pdf,.jpg,.jpeg,.png">
-
-<p class="note">
-Les fichiers sélectionnés ne sont pas téléversés automatiquement. Vous pourrez les joindre manuellement après ouverture de WhatsApp ou de votre messagerie.
-</p>
+<p class="note">Les fichiers sélectionnés ne sont pas téléversés automatiquement. Vous pourrez les joindre manuellement après ouverture de WhatsApp ou de votre messagerie.</p>
 
 <label style="font-weight:normal">
 <input type="checkbox" id="consent" required>
 J'accepte que mes informations soient utilisées pour traiter ma demande.
 </label>
 
-<button type="button" class="btn" id="sendWhatsApp">
-Envoyer ma demande par WhatsApp
-</button>
-
-<button type="button" class="btn" id="sendEmail" style="background:#14532d">
-Envoyer ma demande par e-mail
-</button>
-
-<p class="note">
-Vérifiez vos informations avant l'envoi. N'envoyez pas de documents confidentiels sans vérifier le canal de transmission.
-</p>
-
+<button type="button" class="btn" id="sendWhatsApp">Envoyer ma demande par WhatsApp</button>
+<button type="button" class="btn" id="sendEmail" style="background:#14532d">Envoyer ma demande par e-mail</button>
+<p class="note">Vérifiez vos informations avant l'envoi. N'envoyez pas de documents confidentiels sans vérifier le canal de transmission.</p>
 </div>
 </form>
 </div>
 </section>
 
 <section class="contact" id="contact">
-
-<img class="contact-logo" src="logo-cabinet.png" alt="Logo Cabinet Chokri Ammar">
-
 <h2>Contactez notre cabinet</h2>
-
 <p><strong>Cabinet Chokri Ammar – Conseiller Fiscal</strong></p>
-
 <p>Rue Abou Baker Razi, Grombalia, Tunisie</p>
-
 <p>Téléphone : 52 764 147</p>
-
 <p>Email : cabinet.chokriammar@gmail.com</p>
-
-<a class="btn" href="https://wa.me/21652764147">
-Contacter sur WhatsApp
-</a>
-
+<a class="btn" href="https://wa.me/21652764147">Contacter sur WhatsApp</a>
 </section>
 
 <footer>
@@ -836,15 +336,19 @@ Contacter sur WhatsApp
 </footer>
 
 <script>
+const service=document.getElementById("service");
 
-const service = document.getElementById("service");
-
-const sections = [
+const sections=[
 "rne","creation","personne","paie","employeur",
 "fiscal","entreprise","consultation","contentieux","autre"
 ];
 
-const mapping = {
+service.addEventListener("change",function(){
+sections.forEach(id=>{
+document.getElementById(id).classList.add("hidden");
+});
+
+const mapping={
 "Service RNE":"rne",
 "Création de société":"creation",
 "Création personne physique":"personne",
@@ -859,60 +363,44 @@ const mapping = {
 "Autre demande":"autre"
 };
 
-service.addEventListener("change",function(){
-
-sections.forEach(id =>
-document.getElementById(id).classList.add("hidden")
-);
-
-const target = mapping[service.value];
-
+const target=mapping[service.value];
 if(target){
 document.getElementById(target).classList.remove("hidden");
 }
-
 });
 
 function buildClientMessage(){
+ const val=id=>{
+  const element=document.getElementById(id);
+  return element && element.value.trim()?element.value.trim():"Non renseigné";
+ };
 
-const val = id => {
-const element = document.getElementById(id);
+ const files=[...document.getElementById("documents").files]
+  .map(file=>file.name).join(", ")||"Aucun document sélectionné";
 
-return element && element.value.trim()
-? element.value.trim()
-: "Non renseigné";
-};
-
-const files = [
-...document.getElementById("documents").files
-].map(file => file.name).join(", ") || "Aucun document sélectionné";
-
-let message = `NOUVELLE DEMANDE
+ let message=`NOUVELLE DEMANDE
 CABINET CHOKRI AMMAR - CONSEILLER FISCAL
 
 INFORMATIONS CLIENT
 Nom : ${val("nom")}
 Téléphone : ${val("telephone")}
 Email : ${val("email")}
-CIN : ${val("cin")}
 Profil : ${val("profil")}
 
 SERVICE : ${val("service")}
 `;
 
-if(service.value === "Service RNE"){
-
-message += `
+ if(service.value==="Service RNE"){
+  message+=`
 TYPE RNE : ${val("typeRne")}
 Dénomination : ${val("denomRne")}
 Matricule fiscal : ${val("mfRne")}
 Numéro RNE : ${val("numRne")}
 `;
-}
+ }
 
-if(service.value === "Création de société"){
-
-message += `
+ if(service.value==="Création de société"){
+  message+=`
 Forme juridique : ${val("forme")}
 Dénomination 1 : ${val("denom1")}
 Dénomination 2 : ${val("denom2")}
@@ -921,72 +409,65 @@ Activité : ${val("activite")}
 Nombre d'associés : ${val("associes")}
 Siège social : ${val("siege")}
 `;
-}
+ }
 
-if(service.value === "Création personne physique"){
-
-message += `
+ if(service.value==="Création personne physique"){
+  message+=`
 Promoteur : ${val("nomPromoteur")}
 Activité : ${val("activitePP")}
 Adresse : ${val("adressePP")}
 Matricule fiscal : ${val("mfPP")}
 Début d'activité : ${val("datePP")}
 `;
-}
+ }
 
-if(service.value === "Service Paie"){
-
-message += `
+ if(service.value==="Service Paie"){
+  message+=`
 Entreprise : ${val("denomPaie")}
 Matricule fiscal : ${val("mfPaie")}
 Nombre de salariés : ${val("nbSalaries")}
 Période : ${val("periodePaie")}
 Prestation : ${val("typePaie")}
 `;
-}
+ }
 
-if(service.value === "Déclaration employeur"){
-
-message += `
+ if(service.value==="Déclaration employeur"){
+  message+=`
 Entreprise : ${val("denomEmployeur")}
 Matricule fiscal : ${val("mfEmployeur")}
 Année : ${val("anneeEmployeur")}
 Salariés : ${val("nbEmployeur")}
 Détails : ${val("detailsEmployeur")}
 `;
-}
+ }
 
-if(["Déclaration fiscale","Régularisation fiscale"].includes(service.value)){
-
-message += `
+ if(service.value==="Déclaration fiscale"||service.value==="Régularisation fiscale"){
+  message+=`
 Matricule fiscal : ${val("mfFiscal")}
 Type : ${val("typeFiscal")}
 Période : ${val("periode")}
 `;
-}
+ }
 
-if(["Audit fiscal","Modification de société"].includes(service.value)){
-
-message += `
+ if(["Audit fiscal","Modification de société"].includes(service.value)){
+  message+=`
 Entreprise : ${val("denomEntreprise")}
 Matricule fiscal : ${val("mfEntreprise")}
 Numéro RNE : ${val("rneEntreprise")}
 `;
-}
+ }
 
-if(service.value === "Consultation fiscale"){
-
-message += `
+ if(service.value==="Consultation fiscale"){
+  message+=`
 Entreprise : ${val("entrepriseConsultation")}
 Matricule fiscal : ${val("mfConsultation")}
 Thème : ${val("themeConsultation")}
 Question : ${val("questionConsultation")}
 `;
-}
+ }
 
-if(service.value === "Contrôle et contentieux fiscal"){
-
-message += `
+ if(service.value==="Contrôle et contentieux fiscal"){
+  message+=`
 Entreprise : ${val("denomContentieux")}
 Matricule fiscal : ${val("mfContentieux")}
 Type : ${val("typeContentieux")}
@@ -994,62 +475,43 @@ Période : ${val("periodeContentieux")}
 Date notification : ${val("dateContentieux")}
 Situation : ${val("detailsContentieux")}
 `;
-}
+ }
 
-if(service.value === "Autre demande"){
-
-message += `
+ if(service.value==="Autre demande"){
+  message+=`
 Demande : ${val("detailsAutre")}
 `;
-}
+ }
 
-message += `
+ message+=`
 Informations complémentaires : ${val("details")}
-
 Documents sélectionnés (à joindre manuellement) : ${files}
 
 Merci de me contacter pour cette demande.`;
 
-return message;
-
+ return message;
 }
 
 function validateClientForm(){
-
-return document.getElementById("clientForm").reportValidity();
-
+ const form=document.getElementById("clientForm");
+ return form.reportValidity();
 }
 
 document.getElementById("sendWhatsApp").addEventListener("click",function(){
-
-if(!validateClientForm()) return;
-
-const message = buildClientMessage();
-
-const url = "https://wa.me/21652764147?text=" + encodeURIComponent(message);
-
-window.open(url,"_blank","noopener");
-
+ if(!validateClientForm()) return;
+ const message=buildClientMessage();
+ const url="https://wa.me/21652764147?text="+encodeURIComponent(message);
+ window.open(url,"_blank");
 });
 
 document.getElementById("sendEmail").addEventListener("click",function(){
-
-if(!validateClientForm()) return;
-
-const message = buildClientMessage();
-
-const subject = "Nouvelle demande - Cabinet Chokri Ammar";
-
-const url = "mailto:cabinet.chokriammar@gmail.com?subject="
-+ encodeURIComponent(subject)
-+ "&body="
-+ encodeURIComponent(message);
-
-window.location.href = url;
-
+ if(!validateClientForm()) return;
+ const message=buildClientMessage();
+ const subject="Nouvelle demande - Cabinet Chokri Ammar";
+ const url="mailto:cabinet.chokriammar@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(message);
+ window.location.href=url;
 });
-
 </script>
 
 </body>
-</html>
+</html
