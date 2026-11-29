@@ -120,7 +120,6 @@ et un accompagnement professionnel.</p>
 
 <div class="extra">
 <h3 style="color:#14532d">2. Choix de la prestation</h3>
-
 <label>Service souhaité *</label>
 <select id="service" required>
 <option value="">-- Choisir un service --</option>
@@ -139,7 +138,6 @@ et un accompagnement professionnel.</p>
 </select>
 </div>
 
-<!-- RNE -->
 <div id="rne" class="extra hidden">
 <h3>Informations RNE</h3>
 <label>Type de formalité *</label>
@@ -159,7 +157,6 @@ et un accompagnement professionnel.</p>
 <input id="numRne">
 </div>
 
-<!-- CREATION SOCIETE -->
 <div id="creation" class="extra hidden">
 <h3>Création de société</h3>
 <label>Forme juridique</label>
@@ -184,7 +181,6 @@ et un accompagnement professionnel.</p>
 <input id="siege">
 </div>
 
-<!-- PERSONNE PHYSIQUE -->
 <div id="personne" class="extra hidden">
 <h3>Création personne physique</h3>
 <label>Nom et prénom du promoteur</label>
@@ -199,7 +195,6 @@ et un accompagnement professionnel.</p>
 <input id="datePP" type="date">
 </div>
 
-<!-- PAIE -->
 <div id="paie" class="extra hidden">
 <h3>Service Paie</h3>
 <label>Dénomination de l'entreprise</label>
@@ -219,7 +214,6 @@ et un accompagnement professionnel.</p>
 </select>
 </div>
 
-<!-- DECLARATION EMPLOYEUR -->
 <div id="employeur" class="extra hidden">
 <h3>Déclaration employeur</h3>
 <label>Dénomination de l'entreprise</label>
@@ -234,7 +228,6 @@ et un accompagnement professionnel.</p>
 <textarea id="detailsEmployeur"></textarea>
 </div>
 
-<!-- FISCAL -->
 <div id="fiscal" class="extra hidden">
 <h3>Déclarations et régularisation fiscales</h3>
 <label>Matricule fiscal</label>
@@ -251,7 +244,6 @@ et un accompagnement professionnel.</p>
 <input id="periode" placeholder="Exemple : 2025">
 </div>
 
-<!-- ENTREPRISE -->
 <div id="entreprise" class="extra hidden">
 <h3>Informations de l'entreprise</h3>
 <label>Dénomination sociale</label>
@@ -262,7 +254,6 @@ et un accompagnement professionnel.</p>
 <input id="rneEntreprise">
 </div>
 
-<!-- CONSULTATION -->
 <div id="consultation" class="extra hidden">
 <h3>Consultation fiscale</h3>
 <label>Entreprise ou activité concernée</label>
@@ -282,7 +273,6 @@ et un accompagnement professionnel.</p>
 <textarea id="questionConsultation"></textarea>
 </div>
 
-<!-- CONTENTIEUX -->
 <div id="contentieux" class="extra hidden">
 <h3>Contrôle et contentieux fiscal</h3>
 <label>Dénomination de l'entreprise</label>
@@ -305,7 +295,6 @@ et un accompagnement professionnel.</p>
 <textarea id="detailsContentieux"></textarea>
 </div>
 
-<!-- AUTRE -->
 <div id="autre" class="extra hidden">
 <h3>Autre demande</h3>
 <label>Décrivez la prestation souhaitée</label>
@@ -319,17 +308,17 @@ et un accompagnement professionnel.</p>
 
 <label>Documents à joindre (facultatif)</label>
 <input type="file" id="documents" multiple accept=".pdf,.jpg,.jpeg,.png">
-<p class="note">Les fichiers sélectionnés ne sont pas téléversés automatiquement. Vous pourrez les joindre manuellement dans WhatsApp après ouverture de la conversation.</p>
+<p class="note">Les fichiers sélectionnés ne sont pas téléversés automatiquement. Vous pourrez les joindre manuellement après ouverture de WhatsApp ou de votre messagerie.</p>
 
 <label style="font-weight:normal">
 <input type="checkbox" id="consent" required>
 J'accepte que mes informations soient utilisées pour traiter ma demande.
 </label>
 
-<button type="submit" class="btn">Envoyer ma demande sur WhatsApp</button>
+<button type="button" class="btn" id="sendWhatsApp">Envoyer ma demande par WhatsApp</button>
+<button type="button" class="btn" id="sendEmail" style="background:#14532d">Envoyer ma demande par e-mail</button>
 <p class="note">Vérifiez vos informations avant l'envoi. N'envoyez pas de documents confidentiels sans vérifier le canal de transmission.</p>
 </div>
-
 </form>
 </div>
 </section>
@@ -381,41 +370,38 @@ document.getElementById(target).classList.remove("hidden");
 }
 });
 
-document.getElementById("clientForm").addEventListener("submit",function(e){
-e.preventDefault();
+function buildClientMessage(){
+ const val=id=>{
+  const element=document.getElementById(id);
+  return element && element.value.trim()?element.value.trim():"Non renseigné";
+ };
 
-const val=id=>{
-const element=document.getElementById(id);
-return element && element.value.trim()?element.value.trim():"Non renseigné";
-};
+ const files=[...document.getElementById("documents").files]
+  .map(file=>file.name).join(", ")||"Aucun document sélectionné";
 
-const files=[...document.getElementById("documents").files]
-.map(file=>file.name).join(", ")||"Aucun document sélectionné";
-
-let message=`NOUVELLE DEMANDE
+ let message=`NOUVELLE DEMANDE
 CABINET CHOKRI AMMAR - CONSEILLER FISCAL
 
 INFORMATIONS CLIENT
 Nom : ${val("nom")}
 Téléphone : ${val("telephone")}
 Email : ${val("email")}
-CIN : ${val("cin")}
 Profil : ${val("profil")}
 
 SERVICE : ${val("service")}
 `;
 
-if(service.value==="Service RNE"){
-message+=`
+ if(service.value==="Service RNE"){
+  message+=`
 TYPE RNE : ${val("typeRne")}
 Dénomination : ${val("denomRne")}
 Matricule fiscal : ${val("mfRne")}
 Numéro RNE : ${val("numRne")}
 `;
-}
+ }
 
-if(service.value==="Création de société"){
-message+=`
+ if(service.value==="Création de société"){
+  message+=`
 Forme juridique : ${val("forme")}
 Dénomination 1 : ${val("denom1")}
 Dénomination 2 : ${val("denom2")}
@@ -424,65 +410,65 @@ Activité : ${val("activite")}
 Nombre d'associés : ${val("associes")}
 Siège social : ${val("siege")}
 `;
-}
+ }
 
-if(service.value==="Création personne physique"){
-message+=`
+ if(service.value==="Création personne physique"){
+  message+=`
 Promoteur : ${val("nomPromoteur")}
 Activité : ${val("activitePP")}
 Adresse : ${val("adressePP")}
 Matricule fiscal : ${val("mfPP")}
 Début d'activité : ${val("datePP")}
 `;
-}
+ }
 
-if(service.value==="Service Paie"){
-message+=`
+ if(service.value==="Service Paie"){
+  message+=`
 Entreprise : ${val("denomPaie")}
 Matricule fiscal : ${val("mfPaie")}
 Nombre de salariés : ${val("nbSalaries")}
 Période : ${val("periodePaie")}
 Prestation : ${val("typePaie")}
 `;
-}
+ }
 
-if(service.value==="Déclaration employeur"){
-message+=`
+ if(service.value==="Déclaration employeur"){
+  message+=`
 Entreprise : ${val("denomEmployeur")}
 Matricule fiscal : ${val("mfEmployeur")}
 Année : ${val("anneeEmployeur")}
 Salariés : ${val("nbEmployeur")}
 Détails : ${val("detailsEmployeur")}
 `;
-}
+ }
 
-if(service.value==="Déclaration fiscale"||service.value==="Régularisation fiscale"){
-message+=`
+ if(service.value==="Déclaration fiscale"||service.value==="Régularisation fiscale"){
+  message+=`
 Matricule fiscal : ${val("mfFiscal")}
 Type : ${val("typeFiscal")}
 Période : ${val("periode")}
 `;
-}
+ }
 
-if(["Audit fiscal","Modification de société"].includes(service.value)){
-message+=`
+ if(["Audit fiscal","Modification de société"].includes(service.value)){
+  message+=`
 Entreprise : ${val("denomEntreprise")}
 Matricule fiscal : ${val("mfEntreprise")}
 Numéro RNE : ${val("rneEntreprise")}
 `;
-}
+ }
 
-if(service.value==="Consultation fiscale"){
-message+=`
+ if(service.value==="Consultation fiscale"){
+  message+=`
 Entreprise : ${val("entrepriseConsultation")}
 Matricule fiscal : ${val("mfConsultation")}
 Thème : ${val("themeConsultation")}
 Question : ${val("questionConsultation")}
 `;
-}
+ }
 
-if(service.value==="Contrôle et contentieux fiscal"){
-message+=`
+ if(service.value==="Contrôle et contentieux fiscal"){
+  message+=`
 Entreprise : ${val("denomContentieux")}
 Matricule fiscal : ${val("mfContentieux")}
 Type : ${val("typeContentieux")}
@@ -490,23 +476,41 @@ Période : ${val("periodeContentieux")}
 Date notification : ${val("dateContentieux")}
 Situation : ${val("detailsContentieux")}
 `;
-}
+ }
 
-if(service.value==="Autre demande"){
-message+=`
+ if(service.value==="Autre demande"){
+  message+=`
 Demande : ${val("detailsAutre")}
 `;
-}
+ }
 
-message+=`
+ message+=`
 Informations complémentaires : ${val("details")}
 Documents sélectionnés (à joindre manuellement) : ${files}
 
 Merci de me contacter pour cette demande.`;
 
-const url="https://wa.me/21652764147?text="+encodeURIComponent(message);
+ return message;
+}
 
-window.open(url,"_blank");
+function validateClientForm(){
+ const form=document.getElementById("clientForm");
+ return form.reportValidity();
+}
+
+document.getElementById("sendWhatsApp").addEventListener("click",function(){
+ if(!validateClientForm()) return;
+ const message=buildClientMessage();
+ const url="https://wa.me/21652764147?text="+encodeURIComponent(message);
+ window.open(url,"_blank");
+});
+
+document.getElementById("sendEmail").addEventListener("click",function(){
+ if(!validateClientForm()) return;
+ const message=buildClientMessage();
+ const subject="Nouvelle demande - Cabinet Chokri Ammar";
+ const url="mailto:cabinet.chokriammar@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(message);
+ window.location.href=url;
 });
 </script>
 
